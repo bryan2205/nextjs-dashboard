@@ -1,10 +1,7 @@
 import Image from 'next/image';
 import { lusitana } from '@/app/fonts';
 import Search from '@/components/search';
-import {
-  CustomersTableType,
-  FormattedCustomersTable,
-} from '@/app/lib/definitions';
+import { CustomersTableType, FormattedCustomersTable } from '@/lib/definitions';
 
 export default async function CustomersTable({
   customers,
