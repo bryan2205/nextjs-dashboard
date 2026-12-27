@@ -9,7 +9,7 @@ import LatestInvoices from '@/features/dashboard/latest-invoices';
 import RevenueChart from '@/features/dashboard/revenue-chart';
 import { Suspense } from 'react';
 
-export default async function DashboardView() {
+export default function DashboardView() {
   // const revenue = await fetchRevenue();
   // const latestInvoices = await fetchLatestInvoices(); // wait for fetchRevenue() to finish
   // const {
